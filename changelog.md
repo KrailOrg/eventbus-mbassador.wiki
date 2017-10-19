@@ -2,10 +2,11 @@
 # Change Log for eventbus-mbassador
 
 
-# [0.1.0.0](https://github.com/davidsowerby/eventbus-mbassador/tree/) (2017-10-19)
+# [0.1.0.1](https://github.com/davidsowerby/eventbus-mbassador/tree/) (2017-10-19)
 
 ## Summary
 
+- Added gradle wrapper
 - Copied 'global' (singleton) elements from core Krail
 - Initial commit
 
@@ -14,6 +15,11 @@
    None
 
 ## Detail
+
+Added gradle wrapper
+
+
+---
 
 Copied 'global' (singleton) elements from core Krail
 
