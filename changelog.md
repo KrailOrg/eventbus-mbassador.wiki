@@ -2,45 +2,29 @@
 # Change Log for eventbus-mbassador
 
 
-# [0.2.0.0](https://github.com/davidsowerby/eventbus-mbassador/tree/) (2017-10-19)
+# [0.3.0.0](https://github.com/davidsowerby/eventbus-mbassador/tree/) (2018-01-08)
 
 ## Summary
 
-- Implements to eventbus-api, duplication removed
-
-
-## Issues closed
-   None
-
-## Detail
-
-Implements to eventbus-api, duplication removed
-
-
----
----
-
-# [0.1.0.2](https://github.com/davidsowerby/eventbus-mbassador/tree/0.1.0.2) (2017-10-19)
-
-## Summary
-
-- Update Readme
-- Added gradle wrapper
+- Implemented against 0.10.0.0 of the API.
 - Copied 'global' (singleton) elements from core Krail
 - Initial commit
 
 
 ## Issues closed
-   None
+
+### Fixes
+- [1](https://github.com/davidsowerby/eventbus-mbassador/issues/1) KayTee build: Generate Change Log failed
+ 
+
 
 ## Detail
 
-Update Readme
+Implemented against 0.10.0.0 of the API.
 
+Fix [1](https://github.com/davidsowerby/eventbus-mbassador/issues/1) MBassador updated. Implementation of publish element of API complete.  Supports message types of Object and BusMessage but could be extended to other types
 
----
-
-Added gradle wrapper
+Reduced parameterisation in the api
 
 
 ---
