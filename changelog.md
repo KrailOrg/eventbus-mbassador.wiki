@@ -2,7 +2,25 @@
 # Change Log for eventbus-mbassador
 
 
-# [0.5.0.0](https://github.com/davidsowerby/eventbus-mbassador/tree/) (2018-01-10)
+# [0.6.0.0](https://github.com/davidsowerby/eventbus-mbassador/tree/) (2018-04-03)
+
+## Summary
+
+- Update Kotlin, KayTee and API
+
+
+## Issues closed
+   None
+
+## Detail
+
+Update Kotlin, KayTee and API
+
+
+---
+---
+
+# [0.5.0.0](https://github.com/davidsowerby/eventbus-mbassador/tree/0.5.0.0) (2018-01-10)
 
 ## Summary
 
